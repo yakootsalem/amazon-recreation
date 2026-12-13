@@ -1,0 +1,936 @@
+/* =========================================================
+   SECTION 1 - PRODUCT
+   ========================================================= */
+
+.product-section {
+  display: grid;
+
+  /* left image | middle info | right buy box */
+  grid-template-columns:
+    minmax(300px, 23%)
+    minmax(460px, 1fr)
+    375px;
+
+  column-gap: 22px;
+
+  width: 100%;
+  max-width: 100%;
+
+  padding: 8px 14px 0;
+
+  color: #0f1111;
+
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+/* =========================================================
+   LEFT - PRODUCT GALLERY
+   ========================================================= */
+
+.product-gallery {
+  min-width: 0;
+}
+
+.main-product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 405px;
+
+  padding: 5px 0;
+}
+
+#main-display-image {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  max-width: 290px;
+  max-height: 390px;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   THUMBNAILS
+   ========================================================= */
+
+.product-thumbnails {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  margin-top: 6px;
+}
+
+.thumbnail {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 52px;
+  height: 66px;
+
+  padding: 3px;
+
+  border: 1px solid #888c8c;
+  border-radius: 8px;
+
+  background-color: white;
+
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.thumbnail img {
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+}
+
+.thumbnail.active {
+  border: 2px solid #2162a1;
+}
+
+.thumbnail:hover {
+  border-color: #2162a1;
+}
+
+.more-images::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.more-images span {
+  position: absolute;
+  z-index: 2;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MIDDLE - PRODUCT INFO
+   ========================================================= */
+
+.product-info {
+  min-width: 0;
+
+  padding-top: 0;
+}
+
+.product-title-row {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 10px;
+}
+
+.product-title {
+  flex: 1;
+
+  margin: 0;
+
+  color: #0f1111;
+
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+
+/* =========================================================
+   SHARE BUTTON
+   ========================================================= */
+.share-button {
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+
+  background-color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+.share-icon {
+  display: block;
+
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+}
+
+.share-button:hover {
+  background-color: #f7fafa;
+}
+
+/* =========================================================
+   SUBTITLE
+   ========================================================= */
+
+.product-subtitle {
+  margin: 2px 0 1px;
+
+  color: #565959;
+
+  font-size: 16px;
+  line-height: 21px;
+}
+
+
+/* =========================================================
+   PRODUCT META
+   ========================================================= */
+
+.product-meta {
+  margin: 0;
+
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.product-meta a,
+.rating-count,
+.discount-row a,
+.shipping-info a,
+.deliver-link,
+.report-link,
+.seller-info a,
+.see-more {
+  color: #2162a1;
+
+  text-decoration: none;
+}
+
+.product-meta a:hover,
+.rating-count:hover,
+.discount-row a:hover,
+.shipping-info a:hover,
+.deliver-link:hover,
+.report-link:hover,
+.seller-info a:hover,
+.see-more:hover {
+  color: #c7511f;
+
+  text-decoration: underline;
+}
+
+.meta-divider {
+  margin: 0 10px;
+
+  color: #888c8c;
+}
+
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.rating-row {
+  display: flex;
+  align-items: center;
+
+  margin-top: 10px;
+
+  font-size: 14px;
+}
+
+.rating-number {
+  margin-right: 4px;
+}
+
+.stars {
+  color: #de7921;
+
+  font-size: 17px;
+
+  letter-spacing: -2px;
+}
+
+.rating-arrow {
+  margin: 0 4px;
+
+  font-size: 16px;
+}
+
+.rating-count {
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   AMAZON'S CHOICE
+   ========================================================= */
+
+.amazon-choice {
+  display: inline-block;
+
+  margin-top: 7px;
+
+  padding: 4px 6px;
+
+  border-radius: 4px;
+
+  background-color: #0f1b2b;
+
+  color: white;
+
+  font-size: 14px;
+  line-height: 16px;
+}
+
+
+/* =========================================================
+   SUSTAINABILITY
+   ========================================================= */
+
+.sustainability-row {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 18px;
+
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.leaf-icon {
+  display: block;
+
+  width: 20px;
+  height: 25px;
+
+  object-fit: contain;
+
+  flex-shrink: 0;
+}
+
+.sustainability-arrow {
+  margin-left: 3px;
+
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+.product-divider {
+  margin: 14px 0 20px;
+
+  border: 0;
+  border-top: 1px solid #d5d9d9;
+}
+
+
+/* =========================================================
+   DISCOUNTS
+   ========================================================= */
+
+.discount-row {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 9px;
+
+  font-size: 16px;
+}
+
+.discount-badge {
+  display: inline-block;
+
+  padding: 3px 7px;
+
+  background-color: #7fda69;
+
+  color: #0f1111;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.product-description {
+  margin: 3px 0 13px;
+
+  font-size: 16px;
+  line-height: 25px;
+}
+
+
+/* =========================================================
+   REPORT LINK
+   ========================================================= */
+
+.report-link {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 16px;
+}
+
+.report-icon {
+  display: block;
+
+  width: 18px;
+  height: 20px;
+
+  object-fit: contain;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   RIGHT PURCHASE COLUMN
+   ========================================================= */
+/* =========================================================
+   RIGHT PURCHASE COLUMN
+   ========================================================= */
+
+.purchase-column {
+  align-self: start;
+  justify-self: end;
+
+  width: 360px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.buy-box {
+  width: 100%;
+  min-width: 0;
+
+  padding: 20px 18px;
+
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+
+  background-color: #fff;
+}
+
+.buy-box,
+.buy-box p,
+.seller-info,
+.seller-value {
+  max-width: 100%;
+}
+
+.buy-box p {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+/* =========================================================
+   BUY BOX
+   ========================================================= */
+
+.buy-box {
+  width: 100%;
+  min-width: 0;
+
+  padding: 22px 27px 20px;
+
+  border: 1px solid #d5d9d9;
+
+  background-color: white;
+}
+
+/* Prevent text from overflowing outside the buy box */
+
+.buy-box,
+.buy-box p,
+.seller-info,
+.seller-value {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.shipping-info,
+.delivery-info,
+.fast-delivery {
+  max-width: 100%;
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.price {
+  display: flex;
+  align-items: flex-start;
+
+  margin: 0 0 14px;
+
+  color: #0f1111;
+}
+
+.currency {
+  margin-top: 4px;
+  margin-right: 2px;
+
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.price-main {
+  font-size: 28px;
+  line-height: 30px;
+  font-weight: 400;
+}
+
+.price-decimal {
+  margin-top: 3px;
+
+  font-size: 13px;
+  line-height: 18px;
+}
+
+
+/* =========================================================
+   SHIPPING
+   ========================================================= */
+.shipping-info {
+  margin: 0 0 14px;
+
+  color: #565959;
+
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.delivery-info {
+  margin: 0 0 14px;
+
+  color: #0f1111;
+
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.fast-delivery {
+  margin: 0 0 16px;
+
+  color: #0f1111;
+
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.green-text {
+  color: #007600;
+}
+
+
+/* =========================================================
+   DELIVERY
+   ========================================================= */
+
+.delivery-info {
+  margin: 0 0 18px;
+
+  color: #0f1111;
+
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.fast-delivery {
+  margin: 0 0 19px;
+
+  color: #0f1111;
+
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.green-text {
+  color: #007600;
+}
+
+
+/* =========================================================
+   DELIVERY LOCATION
+   ========================================================= */
+
+ 
+.deliver-link {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+
+  margin: 4px 0 20px;
+
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.location-pin {
+  color: #565959;
+
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   STOCK
+   ========================================================= */
+.stock {
+  margin-bottom: 14px;
+
+  color: #007600;
+
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* =========================================================
+   QUANTITY
+   ========================================================= */
+
+.quantity-select {
+  width: 100%;
+  height: 40px;
+
+  margin-bottom: 12px;
+  padding: 0 12px;
+
+  border: 1px solid #888c8c;
+  border-radius: 8px;
+
+  background-color: #fff;
+
+  color: #0f1111;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+/* =========================================================
+   ADD TO CART + BUY NOW
+   ========================================================= */
+
+.add-cart-button,
+.buy-now-button {
+  display: block;
+
+  width: 100%;
+  height: 40px;
+
+  border: none;
+  border-radius: 20px;
+
+  color: #0f1111;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.add-cart-button {
+  margin-bottom: 8px;
+  background-color: #ffd814;
+}
+
+.add-cart-button:hover {
+  background-color: #f7ca00;
+}
+
+
+.buy-now-button {
+  background-color: #ffa41c;
+}
+
+.buy-now-button:hover {
+  background-color: #fa8900;
+}
+
+
+/* =========================================================
+   SELLER INFORMATION
+   ========================================================= */
+
+.seller-info {
+  margin-top: 20px;
+
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.seller-row {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+
+  margin-bottom: 6px;
+}
+
+.seller-label {
+  color: #565959;
+}
+
+.seller-value {
+  min-width: 0;
+
+  color: #0f1111;
+  text-decoration: none;
+}
+
+a.seller-value {
+  color: #2162a1;
+}
+
+
+/* =========================================================
+   SEE MORE
+   ========================================================= */
+
+.see-more {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  margin-top: 20px;
+
+  font-size: 14px;
+}
+
+.see-more-arrow {
+  color: #0f1111;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   BUY BOX DIVIDER
+   ========================================================= */
+
+.buy-box-divider {
+  width: 100%;
+
+  margin: 27px 0 20px;
+
+  border-top: 1px solid #d5d9d9;
+}
+
+
+/* =========================================================
+   ADD TO LIST
+   ========================================================= */
+
+.add-list-button {
+  width: 100%;
+  height: 42px;
+
+  padding: 0 15px;
+
+  border: 1px solid #888c8c;
+  border-radius: 9px;
+
+  background-color: white;
+
+  color: #0f1111;
+
+  text-align: left;
+
+  font-family: inherit;
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+.add-list-button:hover {
+  background-color: #f7fafa;
+}
+
+
+/* =========================================================
+   OTHER SELLERS
+   ========================================================= */
+
+.other-sellers {
+  width: 100%;
+
+  margin-top: 18px;
+
+  border: 1px solid #d5d9d9;
+  border-radius: 12px;
+
+  background-color: white;
+
+  overflow: hidden;
+}
+
+.other-sellers h3 {
+  margin: 0;
+
+  padding: 21px 18px;
+
+  color: #0f1111;
+
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.other-sellers-divider {
+  border-top: 1px solid #d5d9d9;
+}
+
+.other-sellers-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  padding: 20px 18px;
+
+  color: #0f1111;
+
+  text-decoration: none;
+}
+
+.other-sellers-text {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.other-sellers-text sup {
+  font-size: 11px;
+}
+
+.other-sellers-arrow {
+  flex-shrink: 0;
+
+  color: #0f1111;
+
+  font-size: 35px;
+  line-height: 35px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1250px) {
+
+ .product-section {
+  display: grid;
+  grid-template-columns: minmax(270px, 22%) minmax(420px, 1fr) 360px;
+  column-gap: 20px;
+
+  width: 100%;
+  max-width: 100%;
+
+  padding: 8px 18px 0;
+
+  color: #0f1111;
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+  #main-display-image {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  max-width: 270px;
+  max-height: 375px;
+
+  object-fit: contain;
+}
+
+  .product-title {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .buy-box {
+    padding: 18px;
+  }
+}
+
+
+@media (max-width: 1000px) {
+
+  .product-section {
+    grid-template-columns: 280px 1fr;
+
+    padding: 10px 15px;
+  }
+
+  .purchase-column {
+    grid-column: 1 / -1;
+
+    max-width: 500px;
+
+    margin: 25px auto 0;
+  }
+}
+
+
+@media (max-width: 750px) {
+
+  .product-section {
+    display: flex;
+    flex-direction: column;
+
+    padding: 12px;
+  }
+
+  .product-gallery,
+  .product-info,
+  .purchase-column {
+    width: 100%;
+  }
+
+  .product-info {
+    margin-top: 20px;
+  }
+
+  .purchase-column {
+    margin-top: 25px;
+  }
+}

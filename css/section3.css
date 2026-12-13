@@ -1,0 +1,590 @@
+/* =========================================================
+   SECTION 3 - DEALS ON RELATED PRODUCTS
+   ========================================================= */
+
+.related-deals {
+  width: 100%;
+
+  padding: 0 0 35px;
+
+  color: #0f1111;
+
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+.section3-divider {
+  width: 100%;
+
+  margin: 0 0 12px;
+
+  border: 0;
+  border-top: 1px solid #d5d9d9;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.related-deals-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin-bottom: 14px;
+}
+
+
+.related-title-area {
+  display: flex;
+  align-items: baseline;
+
+  gap: 7px;
+}
+
+
+.related-deals h2 {
+  margin: 0;
+
+  color: #0f1111;
+
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+
+.related-sponsored {
+  color: #565959;
+
+  font-size: 11px;
+  line-height: 14px;
+}
+
+
+.sponsored-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 12px;
+  height: 12px;
+
+  margin-left: 1px;
+
+  border-radius: 50%;
+
+  background-color: #888c8c;
+
+  color: white;
+
+  font-size: 9px;
+  font-weight: 700;
+}
+
+
+.related-page {
+  padding-right: 2px;
+
+  color: #0f1111;
+
+  font-size: 14px;
+  line-height: 20px;
+}
+
+
+/* =========================================================
+   CAROUSEL
+   ========================================================= */
+
+.related-carousel {
+  position: relative;
+
+  width: 100%;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   PRODUCTS
+   ========================================================= */
+
+.related-products {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  column-gap: 30px;
+
+  width: 100%;
+
+  padding: 0 72px;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   PRODUCT
+   ========================================================= */
+
+.related-product {
+  width: 100%;
+
+  min-width: 0;
+
+  color: #0f1111;
+}
+
+
+/* =========================================================
+   IMAGE
+   ========================================================= */
+
+.related-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 210px;
+
+  margin: 0 0 5px;
+
+  overflow: hidden;
+}
+
+
+.related-image-box img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.related-product-title {
+  display: -webkit-box;
+
+  width: 100%;
+
+  height: 84px;
+
+  color: #2162a1;
+
+  font-size: 14px;
+  line-height: 21px;
+
+  text-decoration: none;
+
+  overflow: hidden;
+
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+
+.related-product-title:hover {
+  color: #c7511f;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.related-rating {
+  display: flex;
+  align-items: center;
+
+  height: 22px;
+
+  margin-top: 1px;
+}
+
+
+.related-stars {
+  color: #de7921;
+
+  font-size: 17px;
+  line-height: 20px;
+
+  letter-spacing: -2px;
+
+  white-space: nowrap;
+}
+
+
+.related-review-count {
+  margin-left: 5px;
+
+  color: #2162a1;
+
+  font-size: 13px;
+  line-height: 18px;
+
+  text-decoration: none;
+}
+
+
+.related-review-count:hover {
+  color: #c7511f;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.related-badge {
+  display: table;
+
+  width: fit-content;
+
+  margin-top: 4px;
+
+  padding: 3px 5px;
+
+  border-radius: 3px;
+
+  color: #ffffff;
+
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+
+.choice-badge {
+  background-color: #232f3e;
+}
+
+
+.bestseller-badge {
+  background-color: #e47911;
+}
+
+
+.deal-badge {
+  background-color: #cc0c39;
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.related-price-row {
+  display: flex;
+  align-items: flex-start;
+
+  margin-top: 5px;
+
+  min-height: 28px;
+
+  color: #0f1111;
+}
+
+
+.related-discount {
+  margin-right: 5px;
+
+  color: #cc0c39;
+
+  font-size: 19px;
+  line-height: 27px;
+  font-weight: 300;
+}
+
+
+.related-currency {
+  margin-top: 5px;
+  margin-right: 2px;
+
+  color: #0f1111;
+
+  font-size: 10px;
+  line-height: 13px;
+}
+
+
+.related-price-whole {
+  color: #0f1111;
+
+  font-size: 21px;
+  line-height: 26px;
+}
+
+
+.related-price-decimal {
+  margin-top: 2px;
+
+  color: #0f1111;
+
+  font-size: 10px;
+  line-height: 13px;
+}
+
+
+/* =========================================================
+   COUNT PRICE
+   ========================================================= */
+
+.related-count-price {
+  margin-top: 1px;
+
+  color: #0f1111;
+
+  font-size: 12px;
+  line-height: 18px;
+}
+
+
+/* =========================================================
+   TYPICAL / LIST
+   ========================================================= */
+
+.related-typical {
+  margin-top: 3px;
+
+  color: #565959;
+
+  font-size: 12px;
+  line-height: 18px;
+}
+
+
+.related-typical span {
+  text-decoration: line-through;
+}
+
+
+/* =========================================================
+   DELIVERY
+   ========================================================= */
+
+.related-delivery {
+  margin-top: 3px;
+
+  color: #0f1111;
+
+  font-size: 12px;
+  line-height: 17px;
+  font-weight: 700;
+}
+
+
+.related-delivery-normal {
+  font-weight: 400;
+}
+
+
+.related-delivery-normal strong {
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   CLIMATE
+   ========================================================= */
+
+.related-climate {
+  margin-top: 3px;
+
+  color: #168342;
+
+  font-size: 12px;
+  line-height: 17px;
+}
+
+
+/* =========================================================
+   CAROUSEL ARROWS
+   ========================================================= */
+
+.related-arrow {
+  position: absolute;
+
+  top: 185px;
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 48px;
+
+  padding: 0 0 5px;
+
+  border: 1px solid #888c8c;
+  border-radius: 9px;
+
+  background-color: #ffffff;
+
+  color: #565959;
+
+  font-family: Arial, sans-serif;
+  font-size: 37px;
+  line-height: 37px;
+  font-weight: 300;
+
+  cursor: pointer;
+}
+
+
+.related-arrow:hover {
+  background-color: #f7fafa;
+}
+
+
+.related-arrow-left {
+  left: 6px;
+}
+
+
+.related-arrow-right {
+  right: 6px;
+}
+
+
+/* =========================================================
+   MEDIUM DESKTOP
+   ========================================================= */
+
+@media (max-width: 1250px) {
+
+  .related-products {
+    column-gap: 20px;
+
+    padding-left: 58px;
+    padding-right: 58px;
+  }
+
+
+  .related-image-box {
+    height: 195px;
+  }
+
+
+  .related-product-title {
+    font-size: 13px;
+    line-height: 19px;
+
+    height: 76px;
+  }
+
+
+  .related-arrow {
+    top: 170px;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .related-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    row-gap: 35px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+  .related-deals h2 {
+    font-size: 21px;
+    line-height: 27px;
+  }
+
+
+  .related-title-area {
+    display: block;
+  }
+
+
+  .related-sponsored {
+    display: block;
+
+    margin-top: 2px;
+  }
+
+
+  .related-page {
+    display: none;
+  }
+
+
+  .related-products {
+    grid-template-columns: 1fr;
+
+    padding-left: 55px;
+    padding-right: 55px;
+  }
+
+
+  .related-product {
+    max-width: 280px;
+
+    margin: 0 auto;
+  }
+
+
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.amazon-footer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-image-link {
+  display: block;
+  width: 100%;
+}
+
+.footer-image {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  margin: 0;
+  padding: 0;
+}

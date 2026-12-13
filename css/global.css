@@ -26,3 +26,18 @@ input,
 select {
   font-family: inherit;
 }
+
+.amazon-main-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  column-gap: 25px;
+
+  width: 100%;
+  padding: 8px 30px 0 16px;
+
+  align-items: start;
+}
+
+.amazon-main-content {
+  min-width: 0;
+}

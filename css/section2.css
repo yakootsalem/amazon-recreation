@@ -1,0 +1,421 @@
+/* =========================================================
+   SECTION 2 - FREQUENTLY BOUGHT TOGETHER
+   ========================================================= */
+
+.frequently-bought {
+  width: 100%;
+  padding: 0 0 35px;
+
+  color: #0f1111;
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+
+/* =========================================================
+   TOP DIVIDER
+   ========================================================= */
+
+.section2-divider {
+  width: 100%;
+
+  margin: 18px 0 18px;
+
+  border: 0;
+  border-top: 1px solid #d5d9d9;
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.frequently-bought h2 {
+  margin: 0 0 20px;
+
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 700;
+
+  color: #0f1111;
+}
+
+
+/* =========================================================
+   MAIN LAYOUT
+
+   PRODUCTS              SUMMARY
+   [1] + [2] + [3]      Total
+                         Button
+   ========================================================= */
+
+.fbt-layout {
+  display: flex;
+  align-items: flex-start;
+
+  width: 100%;
+  min-width: 0;
+}
+
+
+/* =========================================================
+   PRODUCTS AREA
+   ========================================================= */
+
+.fbt-products {
+  display: flex;
+  align-items: flex-start;
+
+  flex: 1 1 auto;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   INDIVIDUAL PRODUCT
+   ========================================================= */
+
+.fbt-product {
+  flex: 1 1 0;
+
+  min-width: 0;
+  max-width: 245px;
+}
+
+
+/* =========================================================
+   PRODUCT IMAGE
+
+   IMPORTANT:
+   Your PNG already contains:
+   - gray background
+   - rounded corners
+   - checkbox
+
+   So we DO NOT recreate them here.
+   ========================================================= */
+
+.fbt-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 195px;
+
+  padding: 0;
+  margin: 0;
+
+  background: transparent;
+}
+
+
+.fbt-image-box img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   PLUS SIGN IMAGE
+   ========================================================= */
+
+.fbt-plus {
+  flex: 0 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 195px;
+}
+
+
+.fbt-plus img {
+  display: block;
+
+  width: 22px;
+  height: auto;
+
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   PRODUCT TITLE
+   ========================================================= */
+
+.fbt-title {
+  display: block;
+
+  margin-top: 14px;
+
+  color: #0f1111;
+
+  font-size: 14px;
+  line-height: 20px;
+
+  text-decoration: none;
+}
+
+
+.fbt-title strong {
+  font-weight: 700;
+}
+
+
+.fbt-link {
+  color: #2162a1;
+}
+
+
+.fbt-link:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.fbt-price {
+  display: flex;
+  align-items: flex-start;
+
+  margin-top: 8px;
+
+  color: #0f1111;
+}
+
+
+.fbt-currency {
+  margin-top: 4px;
+  margin-right: 2px;
+
+  font-size: 11px;
+  line-height: 14px;
+}
+
+
+.fbt-whole {
+  font-size: 22px;
+  line-height: 25px;
+}
+
+
+.fbt-decimal {
+  margin-top: 2px;
+
+  font-size: 11px;
+  line-height: 14px;
+}
+
+
+/* =========================================================
+   SUMMARY
+   ========================================================= */
+
+.fbt-summary {
+  flex: 0 0 320px;
+
+  width: 320px;
+
+  margin-left: 18px;
+  padding-top: 55px;
+}
+
+
+/* =========================================================
+   TOTAL
+   ========================================================= */
+
+.fbt-total {
+  margin: 0 0 9px;
+
+  text-align: center;
+
+  color: #0f1111;
+
+  font-size: 16px;
+  line-height: 22px;
+}
+
+
+.fbt-total span {
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   ADD ALL TO CART BUTTON
+   ========================================================= */
+
+.fbt-cart-button {
+  display: block;
+
+  width: 100%;
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: 0;
+  border-radius: 21px;
+
+  background-color: #ffd814;
+
+  color: #0f1111;
+
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+
+  cursor: pointer;
+}
+
+
+.fbt-cart-button:hover {
+  background-color: #f7ca00;
+}
+
+
+/* =========================================================
+   SHIPPING NOTE
+   ========================================================= */
+
+.fbt-shipping-note {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 10px;
+
+  margin-top: 42px;
+  padding-left: 12px;
+
+  color: #0f1111;
+
+  font-size: 13px;
+  line-height: 18px;
+}
+
+
+/* INFO CIRCLE */
+
+.fbt-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 22px;
+
+  width: 22px;
+  height: 22px;
+
+  margin-top: 1px;
+
+  border-radius: 50%;
+
+  background-color: #2162a1;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+
+.fbt-shipping-note a {
+  display: block;
+
+  color: #2162a1;
+
+  text-decoration: none;
+}
+
+
+.fbt-shipping-note a:hover {
+  color: #c7511f;
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1250px) {
+
+  .fbt-summary {
+    flex-basis: 280px;
+    width: 280px;
+
+    margin-left: 15px;
+  }
+
+}
+
+
+@media (max-width: 1050px) {
+
+  .fbt-layout {
+    flex-direction: column;
+  }
+
+
+  .fbt-products {
+    width: 100%;
+  }
+
+
+  .fbt-summary {
+    width: 340px;
+    max-width: 100%;
+
+    margin: 30px 0 0;
+    padding-top: 0;
+  }
+
+}
+
+
+@media (max-width: 750px) {
+
+  .frequently-bought {
+    padding-bottom: 30px;
+  }
+
+
+  .frequently-bought h2 {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+
+  .fbt-products {
+    flex-direction: column;
+  }
+
+
+  .fbt-product {
+    width: 100%;
+    max-width: 260px;
+
+    margin-bottom: 22px;
+  }
+
+
+  .fbt-plus {
+    display: none;
+  }
+
+
+  .fbt-image-box {
+    height: 205px;
+  }
+
+}

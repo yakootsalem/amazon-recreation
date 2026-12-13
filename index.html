@@ -18,11 +18,16 @@
 
 <body>
 
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
   <header>
 
     <!-- =========================
          TOP NAVIGATION
     ========================== -->
+
     <div class="top-nav">
 
       <!-- Amazon logo -->
@@ -62,7 +67,10 @@
           aria-label="Search Amazon"
         >
 
-        <button class="search-button" aria-label="Search"></button>
+        <button
+          class="search-button"
+          aria-label="Search"
+        ></button>
 
       </div>
 
@@ -179,14 +187,13 @@
     <nav class="category-navigation">
 
       <ul>
-<li>
-  <a href="#">Office Products</a>
-</li>
 
         <li>
-          <a href="#">
-            Amazon Business
-          </a>
+          <a href="#">Office Products</a>
+        </li>
+
+        <li>
+          <a href="#">Amazon Business</a>
         </li>
 
       </ul>
@@ -197,37 +204,64 @@
     <!-- =========================
          ADVERTISEMENT
     ========================== -->
-<!-- Advertisement banner -->
 
+    <div class="ad-banner">
 
-    
-  
+      <div class="ad-banner-content">
 
+        <div class="ad-heading">
+          LEUCHTTURM1917 Notebooks
+        </div>
 
-<div class="ad-banner">
+        <div class="ad-images">
 
-  <div class="ad-banner-content">
+          <img
+            src="images/top1.png"
+            class="ad-img ad-img-1"
+            alt=""
+          >
 
-     <div class="ad-heading">
-  LEUCHTTURM1917 Notebooks
-     </div>
+          <img
+            src="images/top2.png"
+            class="ad-img ad-img-2"
+            alt=""
+          >
 
-    <div class="ad-images">
-      <img src="images/top1.png" class="ad-img ad-img-1" alt="">
-      <img src="images/top2.png" class="ad-img ad-img-2" alt="">
-      <img src="images/top3.png" class="ad-img ad-img-3" alt="">
-      <img src="images/top4.png" class="ad-img ad-img-4" alt="">
-      <img src="images/top5.png" class="ad-img ad-img-5" alt="">
-      <img src="images/top6.png" class="ad-img ad-img-6" alt="">
+          <img
+            src="images/top3.png"
+            class="ad-img ad-img-3"
+            alt=""
+          >
+
+          <img
+            src="images/top4.png"
+            class="ad-img ad-img-4"
+            alt=""
+          >
+
+          <img
+            src="images/top5.png"
+            class="ad-img ad-img-5"
+            alt=""
+          >
+
+          <img
+            src="images/top6.png"
+            class="ad-img ad-img-6"
+            alt=""
+          >
+
+        </div>
+
+      </div>
+
     </div>
 
-  </div>
 
-</div>
+    <div class="ad-sponsored">
+      Sponsored ⓘ
+    </div>
 
-<div class="ad-sponsored">
-  Sponsored ⓘ
-</div>
 
     <!-- =========================
          BREADCRUMBS
@@ -268,302 +302,815 @@
   </header>
 
 
-  <!-- =========================
-       MAIN PRODUCT
-  ========================== -->
+  <!-- =====================================================
+       MAIN AMAZON LAYOUT
 
-  <main>
+       LEFT:
+       Section 1
+       Section 2
 
-    <!-- Section 1 will start here -->
-     <!-- =========================
-     SECTION 1 - PRODUCT
-========================== -->
+       RIGHT:
+       Purchase box
+  ====================================================== -->
 
-<section class="product-section">
+  <main class="amazon-main-layout">
 
-  <!-- LEFT: PRODUCT GALLERY -->
-<div class="product-gallery">
 
-  <!-- Main large image -->
-  <div class="main-product-image">
-    <img
-      src="images/main1.big.png"
-      alt="Real Madrid Notebook"
-      id="main-display-image"
-    >
-  </div>
+    <!-- =====================================================
+         LEFT MAIN CONTENT
+    ====================================================== -->
 
-  <!-- Thumbnail images -->
-  <div class="product-thumbnails">
+    <div class="amazon-main-content">
 
-    <button class="thumbnail active">
-      <img src="images/main1.jpg" alt="Real Madrid notebook front">
-    </button>
 
-    <button class="thumbnail">
-      <img src="images/main2.png" alt="Real Madrid notebook back">
-    </button>
+      <!-- =================================================
+           SECTION 1 - PRODUCT
+      ================================================== -->
 
-    <button class="thumbnail">
-      <img src="images/main3.png" alt="Real Madrid notebook open">
-    </button>
+      <section class="product-section">
 
-    <button class="thumbnail">
-      <img src="images/main4.png" alt="Real Madrid notebook page">
-    </button>
 
-    <button class="thumbnail more-images">
-      <img src="images/main5.png" alt="More Real Madrid notebook images">
-      <span>3+</span>
-    </button>
+        <!-- ===============================================
+             PRODUCT GALLERY
+        ================================================ -->
 
-  </div>
+        <div class="product-gallery">
 
-</div>
-  <!-- MIDDLE: PRODUCT INFORMATION -->
-  <div class="product-info">
 
-    <div class="product-title-row">
+          <!-- Main image -->
+          <div class="main-product-image">
 
-      <h1 class="product-title">
-        Grupo Erik Real Madrid Notebook Journal Hardcover A5 Real Madrid Gifts
-      </h1>
+            <img
+              src="images/main1.big.png"
+              alt="Real Madrid Notebook"
+              id="main-display-image"
+            >
 
-      <button class="share-button" aria-label="Share">
-  <img src="images/share.png" class="share-icon" alt="">
-</button>
+          </div>
+
+
+          <!-- Thumbnails -->
+          <div class="product-thumbnails">
+
+            <button class="thumbnail active">
+
+              <img
+                src="images/main1.jpg"
+                alt="Real Madrid notebook front"
+              >
+
+            </button>
+
+
+            <button class="thumbnail">
+
+              <img
+                src="images/main2.png"
+                alt="Real Madrid notebook back"
+              >
+
+            </button>
+
+
+            <button class="thumbnail">
+
+              <img
+                src="images/main3.png"
+                alt="Real Madrid notebook open"
+              >
+
+            </button>
+
+
+            <button class="thumbnail">
+
+              <img
+                src="images/main4.png"
+                alt="Real Madrid notebook page"
+              >
+
+            </button>
+
+
+            <button class="thumbnail more-images">
+
+              <img
+                src="images/main5.png"
+                alt="More Real Madrid notebook images"
+              >
+
+              <span>3+</span>
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- ===============================================
+             PRODUCT INFORMATION
+        ================================================ -->
+
+        <div class="product-info">
+
+
+          <!-- TITLE -->
+          <div class="product-title-row">
+
+            <h1 class="product-title">
+              Grupo Erik Real Madrid Notebook Journal Hardcover A5 Real Madrid Gifts
+            </h1>
+
+
+            <button
+              class="share-button"
+              aria-label="Share"
+            >
+
+              <img
+                src="images/share.png"
+                class="share-icon"
+                alt=""
+              >
+
+            </button>
+
+          </div>
+
+
+          <!-- SUBTITLE -->
+          <p class="product-subtitle">
+
+            PU leather, 100 dotted pages, pocket notebook, PU leather journal
+
+          </p>
+
+
+          <!-- PRODUCT META -->
+          <div class="product-meta">
+
+            by
+            <a href="#">
+              Grupo Erik
+            </a>
+
+            <span class="meta-divider">
+              |
+            </span>
+
+            Format:
+            <strong>
+              Office Product
+            </strong>
+
+          </div>
+
+
+          <!-- RATING -->
+          <div class="rating-row">
+
+            <span class="rating-number">
+              4.6
+            </span>
+
+            <span class="stars">
+              ★★★★★
+            </span>
+
+            <span class="rating-arrow">
+              ⌄
+            </span>
+
+            <a
+              href="#"
+              class="rating-count"
+            >
+              (279)
+            </a>
+
+          </div>
+
+
+          <!-- AMAZON CHOICE -->
+          <div class="amazon-choice">
+            Amazon's Choice
+          </div>
+
+
+          <!-- SUSTAINABILITY -->
+          <div class="sustainability-row">
+
+            <img
+              src="images/leaf.png"
+              class="leaf-icon"
+              alt=""
+            >
+
+            <span>
+              1 sustainability feature
+            </span>
+
+            <span class="sustainability-arrow">
+              ⌄
+            </span>
+
+          </div>
+
+
+          <hr class="product-divider">
+
+
+          <!-- DISCOUNT 1 -->
+          <div class="discount-row">
+
+            <span class="discount-badge">
+              Save 5%
+            </span>
+
+            <span>
+              on 2 select item(s)
+            </span>
+
+            <a href="#">
+              Shop items ›
+            </a>
+
+          </div>
+
+
+          <!-- DISCOUNT 2 -->
+          <div class="discount-row">
+
+            <span class="discount-badge">
+              Save 10%
+            </span>
+
+            <span>
+              on 4 select item(s)
+            </span>
+
+            <a href="#">
+              Shop items ›
+            </a>
+
+          </div>
+
+
+          <!-- DESCRIPTION -->
+          <p class="product-description">
+
+            Notepad with spiral binding and elastic band for daily use High quality
+            paper (100 gsm). A5 (15.5 x 21.5 cm) and 90 sheets. Check our extensive
+            range of products and get ready for 2020-2021 Academic year with our
+            diary, ring binder, folder and desk pad collection. Always using the
+            best materials out there and offering with 100% official licensed
+            products!
+
+          </p>
+
+
+          <!-- REPORT -->
+          <a
+            href="#"
+            class="report-link"
+          >
+
+            <img
+              src="images/report.png"
+              class="report-icon"
+              alt=""
+            >
+
+            <span>
+              Report an issue with this product or seller
+            </span>
+
+          </a>
+
+        </div>
+
+      </section>
+      <!-- END SECTION 1 -->
+
+
+      <!-- =================================================
+           SECTION 2 - FREQUENTLY BOUGHT TOGETHER
+      ================================================== -->
+
+      <section class="frequently-bought">
+
+
+        <hr class="section2-divider">
+
+
+        <h2>
+          Frequently bought together
+        </h2>
+
+
+        <div class="fbt-layout">
+
+
+          <!-- =============================================
+               PRODUCTS
+          ============================================== -->
+
+          <div class="fbt-products">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="fbt-product">
+
+
+              <div class="fbt-image-box">
+
+                <img
+                  src="images/Frequently bought together 1.png"
+                  alt="Real Madrid Notebook"
+                >
+
+              </div>
+
+
+              <div class="fbt-title">
+
+                <strong>
+                  This item:
+                </strong>
+
+                Grupo Erik Real Madrid Notebook Journal Hardcover A5 Real Madrid...
+
+              </div>
+
+
+              <div class="fbt-price">
+
+                <span class="fbt-currency">
+                  ILS
+                </span>
+
+                <span class="fbt-whole">
+                  63
+                </span>
+
+                <span class="fbt-decimal">
+                  42
+                </span>
+
+              </div>
+
+            </div>
+
+
+            <!-- PLUS -->
+            <div class="fbt-plus">
+
+              <img
+                src="images/Frequently bought together +.png"
+                alt=""
+              >
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="fbt-product">
+
+
+              <div class="fbt-image-box">
+
+                <img
+                  src="images/Frequently bought together 2.png"
+                  alt="Real Madrid Cap"
+                >
+
+              </div>
+
+
+              <a
+                href="#"
+                class="fbt-title fbt-link"
+              >
+
+                Icon Sports Officially Licensed Real Madrid CF Adjustable Cap
+
+              </a>
+
+
+              <div class="fbt-price">
+
+                <span class="fbt-currency">
+                  ILS
+                </span>
+
+                <span class="fbt-whole">
+                  79
+                </span>
+
+                <span class="fbt-decimal">
+                  44
+                </span>
+
+              </div>
+
+            </div>
+
+
+            <!-- PLUS -->
+            <div class="fbt-plus">
+
+              <img
+                src="images/Frequently bought together +.png"
+                alt=""
+              >
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="fbt-product">
+
+
+              <div class="fbt-image-box">
+
+                <img
+                  src="images/Frequently bought together 3.png"
+                  alt="Real Madrid Scarf"
+                >
+
+              </div>
+
+
+              <a
+                href="#"
+                class="fbt-title fbt-link"
+              >
+
+                Icon Sports Officially Licensed Real Madrid CF Soccer Scarf - Unisex Adult
+
+              </a>
+
+
+              <div class="fbt-price">
+
+                <span class="fbt-currency">
+                  ILS
+                </span>
+
+                <span class="fbt-whole">
+                  83
+                </span>
+
+                <span class="fbt-decimal">
+                  95
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- =============================================
+               SUMMARY
+          ============================================== -->
+
+          <div class="fbt-summary">
+
+
+            <div class="fbt-total">
+
+              Total price:
+
+              <span>
+                ILS 226.81
+              </span>
+
+            </div>
+
+
+            <button class="fbt-cart-button">
+              Add all 3 to Cart
+            </button>
+
+
+            <div class="fbt-shipping-note">
+
+
+              <span class="fbt-info-icon">
+                i
+              </span>
+
+
+              <div>
+
+                These items are shipped from and<br>
+                sold by different sellers.
+
+                <a href="#">
+                  Show details
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+      <!-- END SECTION 2 -->
+
 
     </div>
+    <!-- END LEFT MAIN CONTENT -->
 
 
-    <p class="product-subtitle">
-      PU leather, 100 dotted pages, pocket notebook, PU leather journal
-    </p>
+    <!-- =====================================================
+         RIGHT PURCHASE COLUMN
+    ====================================================== -->
+
+    <aside class="purchase-column">
 
 
-    <div class="product-meta">
-      by <a href="#">Grupo Erik</a>
+      <!-- =================================================
+           MAIN BUY BOX
+      ================================================== -->
 
-      <span class="meta-divider">|</span>
-
-      Format: <strong>Office Product</strong>
-    </div>
+      <div class="buy-box">
 
 
-    <!-- RATING -->
-    <div class="rating-row">
+        <!-- PRICE -->
+        <div class="price">
 
-      <span class="rating-number">4.6</span>
+          <span class="currency">
+            ILS
+          </span>
 
-      <span class="stars">★★★★★</span>
+          <span class="price-main">
+            63
+          </span>
 
-      <span class="rating-arrow">⌄</span>
+          <span class="price-decimal">
+            42
+          </span>
 
-      <a href="#" class="rating-count">(279)</a>
-
-    </div>
-
-
-    <!-- AMAZON CHOICE -->
-    <div class="amazon-choice">
-      Amazon's Choice
-    </div>
+        </div>
 
 
-    <!-- SUSTAINABILITY -->
-    <div class="sustainability-row">
+        <!-- SHIPPING -->
+        <p class="shipping-info">
 
-      <img src="images/leaf.png" class="leaf-icon" alt="">
+          No Import Charges &amp; ILS 59.44 Shipping to Israel
 
+          <a href="#">
+            Details
+          </a>
 
-      <span>1 sustainability feature</span>
+          <span class="down-arrow">
+            ⌄
+          </span>
 
-      <span class="sustainability-arrow">⌄</span>
-
-    </div>
-
-
-    <hr class="product-divider">
-
-
-    <!-- DISCOUNTS -->
-    <div class="discount-row">
-
-      <span class="discount-badge">
-        Save 5%
-      </span>
-
-      <span>on 2 select item(s)</span>
-
-      <a href="#">Shop items ›</a>
-
-    </div>
+        </p>
 
 
-    <div class="discount-row">
+        <!-- DELIVERY -->
+        <p class="delivery-info">
 
-      <span class="discount-badge">
-        Save 10%
-      </span>
+          <strong>
+            FREE delivery Sunday, December 27 to Israel
+          </strong>
 
-      <span>on 4 select item(s)</span>
+          on eligible orders over ILS 163.63.
 
-      <a href="#">Shop items ›</a>
+          Order within
 
-    </div>
+          <span class="green-text">
+            12 hrs 10 mins
+          </span>
 
-
-    <!-- DESCRIPTION -->
-    <p class="product-description">
-      Notepad with spiral binding and elastic band for daily use High quality
-      paper (100 gsm). A5 (15.5 x 21.5 cm) and 90 sheets. Check our extensive
-      range of products and get ready for 2020-2021 Academic year with our
-      diary, ring binder, folder and desk pad collection. Always using the
-      best materials out there and offering with 100% official licensed
-      products!
-    </p>
+        </p>
 
 
-    <!-- REPORT -->
-    <a href="#" class="report-link">
-  <img src="images/report.png" class="report-icon" alt="">
-  <span>Report an issue with this product or seller</span>
-</a>
+        <!-- FAST DELIVERY -->
+        <p class="fast-delivery">
 
-  </div>
+          Or fastest delivery
+
+          <strong>
+            Tuesday, December 22
+          </strong>
+
+        </p>
 
 
-  <!-- RIGHT: BUY BOX -->
-  <aside class="purchase-column">
+        <!-- LOCATION -->
+        <a
+          href="#"
+          class="deliver-link"
+        >
 
-  <!-- MAIN BUY BOX -->
-  <div class="buy-box">
+          <span class="location-pin">
+            ◉
+          </span>
 
-    <!-- PRICE -->
-    <div class="price">
-      <span class="currency">ILS</span>
-      <span class="price-main">63</span>
-      <span class="price-decimal">42</span>
-    </div>
+          Deliver to Israel
 
-    <!-- SHIPPING -->
-    <p class="shipping-info">
-      No Import Charges &amp; ILS 59.44 Shipping to Israel
-      <a href="#">Details</a>
-      <span class="down-arrow">⌄</span>
-    </p>
-
-    <!-- FREE DELIVERY -->
-    <p class="delivery-info">
-      <strong>FREE delivery Sunday, December 27 to Israel</strong>
-      on eligible orders over ILS 163.63.
-      Order within <span class="green-text">12 hrs 10 mins</span>
-    </p>
-
-    <!-- FASTEST DELIVERY -->
-    <p class="fast-delivery">
-      Or fastest delivery
-      <strong>Tuesday, December 22</strong>
-    </p>
-
-    <!-- LOCATION -->
-    <a href="#" class="deliver-link">
-      <span class="location-pin">◉</span>
-      Deliver to Israel
-    </a>
-
-    <!-- STOCK -->
-    <div class="stock">
-      In Stock
-    </div>
-
-    <!-- QUANTITY -->
-    <select class="quantity-select" aria-label="Quantity">
-      <option>Quantity: 1</option>
-      <option>Quantity: 2</option>
-      <option>Quantity: 3</option>
-      <option>Quantity: 4</option>
-    </select>
-
-    <!-- BUTTONS -->
-    <button class="add-cart-button">
-      Add to cart
-    </button>
-
-    <button class="buy-now-button">
-      Buy Now
-    </button>
-
-    <!-- SELLER DETAILS -->
-    <div class="seller-info">
-
-      <div class="seller-row">
-        <span class="seller-label">Ships from</span>
-        <span class="seller-value">Amazon</span>
-      </div>
-
-      <div class="seller-row">
-        <span class="seller-label">Sold by</span>
-        <a href="#" class="seller-value">Grupo Erik USA LLC</a>
-      </div>
-
-      <div class="seller-row">
-        <span class="seller-label">Returns</span>
-        <a href="#" class="seller-value">
-          FREE refund/replacement until Jan 31, 2027
         </a>
-      </div>
 
-      <div class="seller-row">
-        <span class="seller-label">Packaging</span>
-        <a href="#" class="seller-value">
-          Ships in product packaging
+
+        <!-- STOCK -->
+        <div class="stock">
+          In Stock
+        </div>
+
+
+        <!-- QUANTITY -->
+        <select
+          class="quantity-select"
+          aria-label="Quantity"
+        >
+
+          <option>
+            Quantity: 1
+          </option>
+
+          <option>
+            Quantity: 2
+          </option>
+
+          <option>
+            Quantity: 3
+          </option>
+
+          <option>
+            Quantity: 4
+          </option>
+
+        </select>
+
+
+        <!-- ADD CART -->
+        <button class="add-cart-button">
+          Add to cart
+        </button>
+
+
+        <!-- BUY NOW -->
+        <button class="buy-now-button">
+          Buy Now
+        </button>
+
+
+        <!-- ===============================================
+             SELLER DETAILS
+        ================================================ -->
+
+        <div class="seller-info">
+
+
+          <div class="seller-row">
+
+            <span class="seller-label">
+              Ships from
+            </span>
+
+            <span class="seller-value">
+              Amazon
+            </span>
+
+          </div>
+
+
+          <div class="seller-row">
+
+            <span class="seller-label">
+              Sold by
+            </span>
+
+            <a
+              href="#"
+              class="seller-value"
+            >
+              Grupo Erik USA LLC
+            </a>
+
+          </div>
+
+
+          <div class="seller-row">
+
+            <span class="seller-label">
+              Returns
+            </span>
+
+            <a
+              href="#"
+              class="seller-value"
+            >
+              FREE refund/replacement until Jan 31, 2027
+            </a>
+
+          </div>
+
+
+          <div class="seller-row">
+
+            <span class="seller-label">
+              Packaging
+            </span>
+
+            <a
+              href="#"
+              class="seller-value"
+            >
+              Ships in product packaging
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- SEE MORE -->
+        <a
+          href="#"
+          class="see-more"
+        >
+
+          <span class="see-more-arrow">
+            ⌄
+          </span>
+
+          See more
+
         </a>
+
+
+        <div class="buy-box-divider"></div>
+
+
+        <!-- ADD TO LIST -->
+        <button class="add-list-button">
+          Add to List
+        </button>
+
       </div>
 
-    </div>
 
-    <!-- SEE MORE -->
-    <a href="#" class="see-more">
-      <span class="see-more-arrow">⌄</span>
-      See more
-    </a>
+      <!-- =================================================
+           OTHER SELLERS
+      ================================================== -->
 
-    <div class="buy-box-divider"></div>
-
-    <!-- ADD TO LIST -->
-    <button class="add-list-button">
-      Add to List
-    </button>
-
-  </div>
+      <div class="other-sellers">
 
 
-  <!-- OTHER SELLERS -->
-  <div class="other-sellers">
+        <h3>
+          Other sellers on Amazon
+        </h3>
 
-    <h3>Other sellers on Amazon</h3>
 
-    <div class="other-sellers-divider"></div>
+        <div class="other-sellers-divider"></div>
 
-    <a href="#" class="other-sellers-content">
 
-      <span class="other-sellers-text">
-        New (2) from <sup>ILS</sup>63<sup>42</sup>
-        &nbsp;&amp;&nbsp;
-        <strong>FREE Shipping</strong> to Israel when you spend over
-        ILS 163.63 on eligible items
-      </span>
+        <a
+          href="#"
+          class="other-sellers-content"
+        >
 
-      <span class="other-sellers-arrow">›</span>
 
-    </a>
+          <span class="other-sellers-text">
 
-  </div>
+            New (2) from
 
-</aside>
+            <sup>ILS</sup>63<sup>42</sup>
 
-</section>
+            &nbsp;&amp;&nbsp;
+
+            <strong>
+              FREE Shipping
+            </strong>
+
+            to Israel when you spend over
+            ILS 163.63 on eligible items
+
+          </span>
+
+
+          <span class="other-sellers-arrow">
+            ›
+          </span>
+
+        </a>
+
+      </div>
+
+    </aside>
+    <!-- END RIGHT PURCHASE COLUMN -->
+
 
   </main>
 

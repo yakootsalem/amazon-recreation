@@ -5,23 +5,21 @@
 .product-section {
   display: grid;
 
-  /* left image | middle info | right buy box */
   grid-template-columns:
-    minmax(300px, 23%)
-    minmax(460px, 1fr)
-    375px;
+    minmax(300px, 32%)
+    minmax(420px, 1fr);
 
-  column-gap: 22px;
+  column-gap: 28px;
 
   width: 100%;
   max-width: 100%;
 
-  padding: 8px 14px 0;
+  padding: 0;
 
   color: #0f1111;
-
   font-family: "Amazon Ember", Arial, sans-serif;
 }
+
 
 /* =========================================================
    LEFT - PRODUCT GALLERY
@@ -30,6 +28,7 @@
 .product-gallery {
   min-width: 0;
 }
+
 
 .main-product-image {
   display: flex;
@@ -41,6 +40,7 @@
 
   padding: 5px 0;
 }
+
 
 #main-display-image {
   display: block;
@@ -69,6 +69,7 @@
   margin-top: 6px;
 }
 
+
 .thumbnail {
   position: relative;
 
@@ -90,6 +91,7 @@
   overflow: hidden;
 }
 
+
 .thumbnail img {
   max-width: 100%;
   max-height: 100%;
@@ -97,13 +99,16 @@
   object-fit: contain;
 }
 
+
 .thumbnail.active {
   border: 2px solid #2162a1;
 }
 
+
 .thumbnail:hover {
   border-color: #2162a1;
 }
+
 
 .more-images::after {
   content: "";
@@ -113,6 +118,7 @@
 
   background-color: rgba(0, 0, 0, 0.45);
 }
+
 
 .more-images span {
   position: absolute;
@@ -131,9 +137,9 @@
 
 .product-info {
   min-width: 0;
-
   padding-top: 0;
 }
+
 
 .product-title-row {
   display: flex;
@@ -141,6 +147,7 @@
 
   gap: 10px;
 }
+
 
 .product-title {
   flex: 1;
@@ -158,6 +165,7 @@
 /* =========================================================
    SHARE BUTTON
    ========================================================= */
+
 .share-button {
   flex-shrink: 0;
 
@@ -165,6 +173,7 @@
   height: 42px;
 
   padding: 0;
+
   border: none;
   border-radius: 50%;
 
@@ -177,6 +186,7 @@
   cursor: pointer;
 }
 
+
 .share-icon {
   display: block;
 
@@ -186,9 +196,11 @@
   object-fit: contain;
 }
 
+
 .share-button:hover {
   background-color: #f7fafa;
 }
+
 
 /* =========================================================
    SUBTITLE
@@ -215,6 +227,7 @@
   line-height: 21px;
 }
 
+
 .product-meta a,
 .rating-count,
 .discount-row a,
@@ -228,6 +241,7 @@
   text-decoration: none;
 }
 
+
 .product-meta a:hover,
 .rating-count:hover,
 .discount-row a:hover,
@@ -240,6 +254,7 @@
 
   text-decoration: underline;
 }
+
 
 .meta-divider {
   margin: 0 10px;
@@ -261,9 +276,11 @@
   font-size: 14px;
 }
 
+
 .rating-number {
   margin-right: 4px;
 }
+
 
 .stars {
   color: #de7921;
@@ -273,11 +290,13 @@
   letter-spacing: -2px;
 }
 
+
 .rating-arrow {
   margin: 0 4px;
 
   font-size: 16px;
 }
+
 
 .rating-count {
   font-size: 14px;
@@ -322,6 +341,7 @@
   font-weight: 500;
 }
 
+
 .leaf-icon {
   display: block;
 
@@ -333,6 +353,7 @@
   flex-shrink: 0;
 }
 
+
 .sustainability-arrow {
   margin-left: 3px;
 
@@ -342,7 +363,7 @@
 
 
 /* =========================================================
-   DIVIDER
+   PRODUCT DIVIDER
    ========================================================= */
 
 .product-divider {
@@ -367,6 +388,7 @@
 
   font-size: 16px;
 }
+
 
 .discount-badge {
   display: inline-block;
@@ -404,6 +426,7 @@
   font-size: 16px;
 }
 
+
 .report-icon {
   display: block;
 
@@ -418,43 +441,24 @@
 
 /* =========================================================
    RIGHT PURCHASE COLUMN
-   ========================================================= */
-/* =========================================================
-   RIGHT PURCHASE COLUMN
+
+   IMPORTANT:
+   This is no longer inside .product-section.
+
+   global.css controls the outer 2-column layout:
+   main content | purchase column
    ========================================================= */
 
 .purchase-column {
   align-self: start;
   justify-self: end;
 
-  width: 360px;
-  max-width: 100%;
-  min-width: 0;
-}
-
-.buy-box {
   width: 100%;
+  max-width: 390px;
   min-width: 0;
-
-  padding: 20px 18px;
-
-  border: 1px solid #d5d9d9;
-  border-radius: 8px;
-
-  background-color: #fff;
 }
 
-.buy-box,
-.buy-box p,
-.seller-info,
-.seller-value {
-  max-width: 100%;
-}
 
-.buy-box p {
-  overflow-wrap: normal;
-  word-break: normal;
-}
 /* =========================================================
    BUY BOX
    ========================================================= */
@@ -462,23 +466,29 @@
 .buy-box {
   width: 100%;
   min-width: 0;
+  max-width: 100%;
 
   padding: 22px 27px 20px;
 
   border: 1px solid #d5d9d9;
+  border-radius: 8px;
 
   background-color: white;
-}
 
-/* Prevent text from overflowing outside the buy box */
-
-.buy-box,
-.buy-box p,
-.seller-info,
-.seller-value {
   overflow-wrap: break-word;
   word-wrap: break-word;
 }
+
+
+.buy-box p,
+.seller-info,
+.seller-value {
+  max-width: 100%;
+
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
 
 .shipping-info,
 .delivery-info,
@@ -500,6 +510,7 @@
   color: #0f1111;
 }
 
+
 .currency {
   margin-top: 4px;
   margin-right: 2px;
@@ -508,11 +519,13 @@
   line-height: 18px;
 }
 
+
 .price-main {
   font-size: 28px;
   line-height: 30px;
   font-weight: 400;
 }
+
 
 .price-decimal {
   margin-top: 3px;
@@ -525,6 +538,7 @@
 /* =========================================================
    SHIPPING
    ========================================================= */
+
 .shipping-info {
   margin: 0 0 14px;
 
@@ -532,28 +546,6 @@
 
   font-size: 14px;
   line-height: 20px;
-}
-
-.delivery-info {
-  margin: 0 0 14px;
-
-  color: #0f1111;
-
-  font-size: 14px;
-  line-height: 20px;
-}
-
-.fast-delivery {
-  margin: 0 0 16px;
-
-  color: #0f1111;
-
-  font-size: 14px;
-  line-height: 20px;
-}
-
-.green-text {
-  color: #007600;
 }
 
 
@@ -570,6 +562,7 @@
   line-height: 25px;
 }
 
+
 .fast-delivery {
   margin: 0 0 19px;
 
@@ -578,6 +571,7 @@
   font-size: 16px;
   line-height: 25px;
 }
+
 
 .green-text {
   color: #007600;
@@ -588,7 +582,6 @@
    DELIVERY LOCATION
    ========================================================= */
 
- 
 .deliver-link {
   display: flex;
   align-items: center;
@@ -601,6 +594,7 @@
   line-height: 18px;
 }
 
+
 .location-pin {
   color: #565959;
 
@@ -611,6 +605,7 @@
 /* =========================================================
    STOCK
    ========================================================= */
+
 .stock {
   margin-bottom: 14px;
 
@@ -619,6 +614,7 @@
   font-size: 18px;
   line-height: 24px;
 }
+
 
 /* =========================================================
    QUANTITY
@@ -644,6 +640,7 @@
   cursor: pointer;
 }
 
+
 /* =========================================================
    ADD TO CART + BUY NOW
    ========================================================= */
@@ -666,10 +663,13 @@
   cursor: pointer;
 }
 
+
 .add-cart-button {
   margin-bottom: 8px;
+
   background-color: #ffd814;
 }
+
 
 .add-cart-button:hover {
   background-color: #f7ca00;
@@ -679,6 +679,7 @@
 .buy-now-button {
   background-color: #ffa41c;
 }
+
 
 .buy-now-button:hover {
   background-color: #fa8900;
@@ -696,23 +697,31 @@
   line-height: 16px;
 }
 
+
 .seller-row {
   display: grid;
-  grid-template-columns: 78px minmax(0, 1fr);
+
+  grid-template-columns:
+    78px
+    minmax(0, 1fr);
 
   margin-bottom: 6px;
 }
+
 
 .seller-label {
   color: #565959;
 }
 
+
 .seller-value {
   min-width: 0;
 
   color: #0f1111;
+
   text-decoration: none;
 }
+
 
 a.seller-value {
   color: #2162a1;
@@ -733,6 +742,7 @@ a.seller-value {
 
   font-size: 14px;
 }
+
 
 .see-more-arrow {
   color: #0f1111;
@@ -780,6 +790,7 @@ a.seller-value {
   cursor: pointer;
 }
 
+
 .add-list-button:hover {
   background-color: #f7fafa;
 }
@@ -802,6 +813,7 @@ a.seller-value {
   overflow: hidden;
 }
 
+
 .other-sellers h3 {
   margin: 0;
 
@@ -813,9 +825,11 @@ a.seller-value {
   font-weight: 700;
 }
 
+
 .other-sellers-divider {
   border-top: 1px solid #d5d9d9;
 }
+
 
 .other-sellers-content {
   display: flex;
@@ -831,14 +845,17 @@ a.seller-value {
   text-decoration: none;
 }
 
+
 .other-sellers-text {
   font-size: 16px;
   line-height: 24px;
 }
 
+
 .other-sellers-text sup {
   font-size: 11px;
 }
+
 
 .other-sellers-arrow {
   flex-shrink: 0;
@@ -851,65 +868,84 @@ a.seller-value {
 
 
 /* =========================================================
-   RESPONSIVE
+   RESPONSIVE - MEDIUM DESKTOP
    ========================================================= */
 
 @media (max-width: 1250px) {
 
- .product-section {
-  display: grid;
-  grid-template-columns: minmax(270px, 22%) minmax(420px, 1fr) 360px;
-  column-gap: 20px;
+  .product-section {
+    grid-template-columns:
+      minmax(260px, 32%)
+      minmax(380px, 1fr);
 
-  width: 100%;
-  max-width: 100%;
+    column-gap: 20px;
 
-  padding: 8px 18px 0;
+    width: 100%;
 
-  color: #0f1111;
-  font-family: "Amazon Ember", Arial, sans-serif;
-}
+    padding: 0;
+  }
+
 
   #main-display-image {
-  display: block;
+    display: block;
 
-  width: auto;
-  height: auto;
+    width: auto;
+    height: auto;
 
-  max-width: 270px;
-  max-height: 375px;
+    max-width: 270px;
+    max-height: 375px;
 
-  object-fit: contain;
-}
+    object-fit: contain;
+  }
+
 
   .product-title {
     font-size: 20px;
     line-height: 26px;
   }
 
+
   .buy-box {
     padding: 18px;
   }
+
 }
 
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
 
 @media (max-width: 1000px) {
 
   .product-section {
-    grid-template-columns: 280px 1fr;
+    grid-template-columns:
+      minmax(240px, 38%)
+      minmax(0, 1fr);
 
-    padding: 10px 15px;
+    column-gap: 18px;
+
+    padding: 0;
   }
 
-  .purchase-column {
-    grid-column: 1 / -1;
 
-    max-width: 500px;
-
-    margin: 25px auto 0;
+  #main-display-image {
+    max-width: 240px;
+    max-height: 350px;
   }
+
+
+  .product-title {
+    font-size: 19px;
+    line-height: 25px;
+  }
+
 }
 
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
 
 @media (max-width: 750px) {
 
@@ -917,20 +953,39 @@ a.seller-value {
     display: flex;
     flex-direction: column;
 
-    padding: 12px;
+    width: 100%;
+
+    padding: 0;
   }
 
+
   .product-gallery,
-  .product-info,
-  .purchase-column {
+  .product-info {
     width: 100%;
   }
+
 
   .product-info {
     margin-top: 20px;
   }
 
+
+  .main-product-image {
+    height: 360px;
+  }
+
+
+  #main-display-image {
+    max-width: 280px;
+    max-height: 340px;
+  }
+
+
   .purchase-column {
+    width: 100%;
+    max-width: 100%;
+
     margin-top: 25px;
   }
+
 }
